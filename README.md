@@ -1,10 +1,10 @@
 # Privacy Policy Website — Hosting & Deployment Guide
 
-This static website (HTML + CSS, no backend required) is ready for immediate deployment on any static hosting provider such as GitHub Pages, Netlify, Cloudflare Pages, or Vercel.
+This static website (HTML + CSS, no backend required) is published with GitHub Pages.
 
-## Before Publishing
-1. Replace `[Developer / Company Name]` and `[support@example.com]` / `[destek@example.com]` in `index.html`, `privacy-tr.html`, and `privacy-en.html` with your actual developer name and support email.
-2. Upload the contents of `Privacy_Policy_Website/` to your hosting provider.
-3. Add the resulting live HTTPS URL (e.g. `https://yourdomain.com/privacy-en.html`) to App Store Connect under **App Information > Privacy Policy URL**.
+## Public URLs
+- Turkish: https://suatcebeci.github.io/Contacts-Backup/privacy-tr.html
+- English: https://suatcebeci.github.io/Contacts-Backup/privacy-en.html
+- Landing page: https://suatcebeci.github.io/Contacts-Backup/
 
-> Note: App Store Connect requires a live, publicly accessible HTTPS URL. Local files alone cannot be used as the App Store Privacy Policy URL.
+The site is served from the repository's `main` branch root. Keep the developer name, support email, and policy contents consistent with the app and App Store Connect disclosures.
